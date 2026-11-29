@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23241640'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23ff7a2f'%3E%E2%9A%94%3C/text%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #120a18; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: system-ui, sans-serif; color: #e9d5ff; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #241640;
+           image-rendering: auto; outline: none; }
+  #bar { display: flex; justify-content: space-between; padding: 8px 4px 0;
+         font-size: 14px; color: #9a8aa0; }
+  #mute-note { color: #ffd21f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" tabindex="0"></canvas>
+  <div id="bar">
+    <span>EMBER CLASH — same-keyboard 2-player fighting · best of 3 · 60s rounds</span>
+    <span id="mute-note"></span>
+  </div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/particles.js"></script>
+<script src="src/stage.js"></script>
+<script src="src/fighter.js"></script>
+<script src="src/render.js"></script>
+<script src="src/game.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
